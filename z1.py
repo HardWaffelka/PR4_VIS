@@ -1,0 +1,6 @@
+raw = input("ФИО: ")
+print(f"Было:  '{raw}'")
+words = raw.split()
+norm = " ".join(w.capitalize() for w in words)
+print(f"Стало: '{norm}'")
+print(f"Слов: {len(words)}")
