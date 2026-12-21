@@ -2,7 +2,8 @@ ANKETA_FILE = "anketa.txt"
 OK_FILE = "ok.txt"
 ERRORS_FILE = "errors.txt"
 
-print "hello world!"
+# A
+print("hello world!")
 
 def normalize_fio(raw):
     """Возвращает нормализованное ФИО или None, если слов меньше двух."""
