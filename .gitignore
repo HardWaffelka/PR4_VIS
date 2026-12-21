@@ -1,2 +1,5 @@
-secret.txt 
-__pycache__/ 
+__pycache__/
+.venv/
+ok.txt
+errors.txt
+secret.txt
